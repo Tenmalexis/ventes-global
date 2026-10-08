@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="UTF-8">
+<!-- saved from url=(0043)https://tenmalexis.github.io/ventes-global/ -->
+<html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tenmalexis — Classement HDV sur 30 jours</title>
 <meta name="description" content="Tous les bilans mensuels Tenmalexis des ventes HDV sur 30 jours : Dofus, Prysmaradites, Familiers, Montiliers et équipements.">
-<link rel="preconnect" href="https://fonts.bunny.net">
-<link href="https://fonts.bunny.net/css?family=rajdhani:500,600,700|dm-sans:400,500,600,700|exo-2:400,500,600" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.bunny.net/">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Exo+2:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#0a0c10;
@@ -277,7 +277,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:27
   <section>
     <div class="toolbar">
       <div><div class="toolbar-title">Historique des bilans</div><div class="toolbar-sub">Du plus récent au plus ancien • données regroupées sur 30 jours</div></div>
-      <div class="count" id="count"></div>
+      <div class="count" id="count">6 bilans disponibles</div>
     </div>
     <div class="timeline" id="timeline"></div>
   </section>
@@ -287,6 +287,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:27
 
 <script>
 const REPORTS = [
+  { month:'Septembre', year:2026, recap:'https://tenmalexis.github.io/ventes-items-septembre26/', video:'https://www.youtube.com/watch?v=0sGFllL6xcM' },
   { month:'Août', year:2026, recap:'https://tenmalexis.github.io/ventes-items-aout/', video:'https://www.youtube.com/watch?v=9gbuZ7aQ6hg' },
   { month:'Juillet', year:2026, recap:'https://tenmalexis.github.io/ventes-items-juillet/', video:'https://www.youtube.com/watch?v=TV0Fen83g84' },
   { month:'Juin', year:2026, recap:'https://tenmalexis.github.io/ventes-items-juin/', video:'https://www.youtube.com/watch?v=ry1jsE9fvRU' },
@@ -328,5 +329,6 @@ REPORTS.forEach((r, i) => {
   timeline.appendChild(article);
 });
 </script>
-</body>
-</html>
+
+
+</body></html>
