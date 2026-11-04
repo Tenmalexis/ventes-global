@@ -270,16 +270,121 @@ footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:27
     <h1>Classement HDV <span>par catégorie</span></h1>
     <p>Retrouve tous mes bilans mensuels des objets les plus vendus en Hôtel de Vente. Clique sur un mois pour ouvrir le récap complet et la vidéo YouTube associée.</p>
     <div class="categories" aria-label="Catégories suivies">
-      <span class="chip">Dofus</span><span class="chip">Prysmaradites</span><span class="chip">Familiers</span><span class="chip">Montiliers</span><span class="chip">Équipements Sagesse</span><span class="chip">Équipements Drop</span><span class="chip">Équipements Classiques</span>
+      <span class="chip">Dofus</span><span class="chip">Prysmaradites</span><span class="chip">Familiers</span><span class="chip">Montiliers</span><span class="chip">Équipements Sagesse</span><span class="chip">Équipements Drop</span><span class="chip">Équipements Classiques</span><span class="chip">Équipements Légendaires</span>
     </div>
   </section>
 
   <section>
     <div class="toolbar">
       <div><div class="toolbar-title">Historique des bilans</div><div class="toolbar-sub">Du plus récent au plus ancien • données regroupées sur 30 jours</div></div>
-      <div class="count" id="count">6 bilans disponibles</div>
+      <div class="count" id="count">7 bilans disponibles</div>
     </div>
-    <div class="timeline" id="timeline"></div>
+    <div class="timeline" id="timeline"><article class="month-card open">
+    <button class="month-toggle" type="button" aria-expanded="true">
+      <span class="month-main">
+        <span class="month-index month-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt=""></span>
+        <span class="month-copy"><span class="month-name">Octobre 2026</span><span class="month-meta">Classement HDV • 8 catégories • période de 30 jours</span></span>
+      </span>
+      <span class="chevron">⌄</span>
+    </button>
+    <div class="month-content"><div class="month-inner"><div class="month-actions">
+      <a class="action recap" href="https://tenmalexis.github.io/ventes-items-octobre26/" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon recap-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt="Logo récap HDV"></span><span class="action-copy"><span class="action-title">Voir le récap complet</span><span class="action-sub">Classements, volumes et données du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+      <a class="action video" href="https://www.youtube.com/watch?v=R75KOyyugjU" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon youtube-logo" aria-hidden="true"><span class="yt-play"></span></span><span class="action-copy"><span class="action-title">Voir la vidéo YouTube</span><span class="action-sub">Mon analyse complète du classement du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+    </div></div></div></article><article class="month-card">
+    <button class="month-toggle" type="button" aria-expanded="false">
+      <span class="month-main">
+        <span class="month-index month-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt=""></span>
+        <span class="month-copy"><span class="month-name">Septembre 2026</span><span class="month-meta">Classement HDV • ${r.categories || 7} catégories • période de 30 jours</span></span>
+      </span>
+      <span class="chevron">⌄</span>
+    </button>
+    <div class="month-content"><div class="month-inner"><div class="month-actions">
+      <a class="action recap" href="https://tenmalexis.github.io/ventes-items-septembre26/" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon recap-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt="Logo récap HDV"></span><span class="action-copy"><span class="action-title">Voir le récap complet</span><span class="action-sub">Classements, volumes et données du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+      <a class="action video" href="https://www.youtube.com/watch?v=0sGFllL6xcM" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon youtube-logo" aria-hidden="true"><span class="yt-play"></span></span><span class="action-copy"><span class="action-title">Voir la vidéo YouTube</span><span class="action-sub">Mon analyse complète du classement du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+    </div></div></div></article><article class="month-card">
+    <button class="month-toggle" type="button" aria-expanded="false">
+      <span class="month-main">
+        <span class="month-index month-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt=""></span>
+        <span class="month-copy"><span class="month-name">Août 2026</span><span class="month-meta">Classement HDV • 7 catégories • période de 30 jours</span></span>
+      </span>
+      <span class="chevron">⌄</span>
+    </button>
+    <div class="month-content"><div class="month-inner"><div class="month-actions">
+      <a class="action recap" href="https://tenmalexis.github.io/ventes-items-aout/" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon recap-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt="Logo récap HDV"></span><span class="action-copy"><span class="action-title">Voir le récap complet</span><span class="action-sub">Classements, volumes et données du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+      <a class="action video" href="https://www.youtube.com/watch?v=9gbuZ7aQ6hg" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon youtube-logo" aria-hidden="true"><span class="yt-play"></span></span><span class="action-copy"><span class="action-title">Voir la vidéo YouTube</span><span class="action-sub">Mon analyse complète du classement du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+    </div></div></div></article><article class="month-card">
+    <button class="month-toggle" type="button" aria-expanded="false">
+      <span class="month-main">
+        <span class="month-index month-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt=""></span>
+        <span class="month-copy"><span class="month-name">Juillet 2026</span><span class="month-meta">Classement HDV • 7 catégories • période de 30 jours</span></span>
+      </span>
+      <span class="chevron">⌄</span>
+    </button>
+    <div class="month-content"><div class="month-inner"><div class="month-actions">
+      <a class="action recap" href="https://tenmalexis.github.io/ventes-items-juillet/" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon recap-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt="Logo récap HDV"></span><span class="action-copy"><span class="action-title">Voir le récap complet</span><span class="action-sub">Classements, volumes et données du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+      <a class="action video" href="https://www.youtube.com/watch?v=TV0Fen83g84" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon youtube-logo" aria-hidden="true"><span class="yt-play"></span></span><span class="action-copy"><span class="action-title">Voir la vidéo YouTube</span><span class="action-sub">Mon analyse complète du classement du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+    </div></div></div></article><article class="month-card">
+    <button class="month-toggle" type="button" aria-expanded="false">
+      <span class="month-main">
+        <span class="month-index month-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt=""></span>
+        <span class="month-copy"><span class="month-name">Juin 2026</span><span class="month-meta">Classement HDV • 7 catégories • période de 30 jours</span></span>
+      </span>
+      <span class="chevron">⌄</span>
+    </button>
+    <div class="month-content"><div class="month-inner"><div class="month-actions">
+      <a class="action recap" href="https://tenmalexis.github.io/ventes-items-juin/" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon recap-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt="Logo récap HDV"></span><span class="action-copy"><span class="action-title">Voir le récap complet</span><span class="action-sub">Classements, volumes et données du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+      <a class="action video" href="https://www.youtube.com/watch?v=ry1jsE9fvRU" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon youtube-logo" aria-hidden="true"><span class="yt-play"></span></span><span class="action-copy"><span class="action-title">Voir la vidéo YouTube</span><span class="action-sub">Mon analyse complète du classement du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+    </div></div></div></article><article class="month-card">
+    <button class="month-toggle" type="button" aria-expanded="false">
+      <span class="month-main">
+        <span class="month-index month-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt=""></span>
+        <span class="month-copy"><span class="month-name">Mai 2026</span><span class="month-meta">Classement HDV • 7 catégories • période de 30 jours</span></span>
+      </span>
+      <span class="chevron">⌄</span>
+    </button>
+    <div class="month-content"><div class="month-inner"><div class="month-actions">
+      <a class="action recap" href="https://tenmalexis.github.io/ventes-items-mai/" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon recap-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt="Logo récap HDV"></span><span class="action-copy"><span class="action-title">Voir le récap complet</span><span class="action-sub">Classements, volumes et données du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+      <a class="action video" href="https://www.youtube.com/watch?v=vW56ePNguMw" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon youtube-logo" aria-hidden="true"><span class="yt-play"></span></span><span class="action-copy"><span class="action-title">Voir la vidéo YouTube</span><span class="action-sub">Mon analyse complète du classement du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+    </div></div></div></article><article class="month-card">
+    <button class="month-toggle" type="button" aria-expanded="false">
+      <span class="month-main">
+        <span class="month-index month-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt=""></span>
+        <span class="month-copy"><span class="month-name">Avril 2026</span><span class="month-meta">Classement HDV • 7 catégories • période de 30 jours</span></span>
+      </span>
+      <span class="chevron">⌄</span>
+    </button>
+    <div class="month-content"><div class="month-inner"><div class="month-actions">
+      <a class="action recap" href="https://tenmalexis.github.io/ventes-items-avril/" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon recap-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt="Logo récap HDV"></span><span class="action-copy"><span class="action-title">Voir le récap complet</span><span class="action-sub">Classements, volumes et données du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+      <a class="action video" href="https://www.youtube.com/watch?v=BJ4c54vIAC8" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon youtube-logo" aria-hidden="true"><span class="yt-play"></span></span><span class="action-copy"><span class="action-title">Voir la vidéo YouTube</span><span class="action-sub">Mon analyse complète du classement du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+    </div></div></div></article></div>
   </section>
 </main>
 
@@ -287,6 +392,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:27
 
 <script>
 const REPORTS = [
+  { month:'Octobre', year:2026, categories:8, recap:'https://tenmalexis.github.io/ventes-items-octobre26/', video:'https://www.youtube.com/watch?v=R75KOyyugjU' },
   { month:'Septembre', year:2026, recap:'https://tenmalexis.github.io/ventes-items-septembre26/', video:'https://www.youtube.com/watch?v=0sGFllL6xcM' },
   { month:'Août', year:2026, recap:'https://tenmalexis.github.io/ventes-items-aout/', video:'https://www.youtube.com/watch?v=9gbuZ7aQ6hg' },
   { month:'Juillet', year:2026, recap:'https://tenmalexis.github.io/ventes-items-juillet/', video:'https://www.youtube.com/watch?v=TV0Fen83g84' },
@@ -296,6 +402,8 @@ const REPORTS = [
 ];
 
 const timeline = document.getElementById('timeline');
+// The saved HTML includes prerendered cards; clear them before interactive rendering.
+timeline.replaceChildren();
 document.getElementById('count').textContent = `${REPORTS.length} bilans disponibles`;
 
 REPORTS.forEach((r, i) => {
@@ -305,7 +413,7 @@ REPORTS.forEach((r, i) => {
     <button class="month-toggle" type="button" aria-expanded="${i===0}">
       <span class="month-main">
         <span class="month-index month-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt=""></span>
-        <span class="month-copy"><span class="month-name">${r.month} ${r.year}</span><span class="month-meta">Classement HDV • 7 catégories • période de 30 jours</span></span>
+        <span class="month-copy"><span class="month-name">${r.month} ${r.year}</span><span class="month-meta">Classement HDV • ${r.categories || 7} catégories • période de 30 jours</span></span>
       </span>
       <span class="chevron">⌄</span>
     </button>
@@ -329,6 +437,7 @@ REPORTS.forEach((r, i) => {
   timeline.appendChild(article);
 });
 </script>
+
 
 
 </body></html>
