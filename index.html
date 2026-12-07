@@ -1,12 +1,11 @@
 <!DOCTYPE html>
-<!-- saved from url=(0043)https://tenmalexis.github.io/ventes-global/ -->
 <html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tenmalexis — Classement HDV sur 30 jours</title>
 <meta name="description" content="Tous les bilans mensuels Tenmalexis des ventes HDV sur 30 jours : Dofus, Prysmaradites, Familiers, Montiliers et équipements.">
 <link rel="preconnect" href="https://fonts.bunny.net/">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Exo+2:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.bunny.net/css?family=dm-sans:400,500,600,700%7Cexo-2:400,500,600,700%7Crajdhani:500,600,700" rel="stylesheet">
 <style>
 :root{
   --bg:#0a0c10;
@@ -277,10 +276,25 @@ footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:27
   <section>
     <div class="toolbar">
       <div><div class="toolbar-title">Historique des bilans</div><div class="toolbar-sub">Du plus récent au plus ancien • données regroupées sur 30 jours</div></div>
-      <div class="count" id="count">7 bilans disponibles</div>
+      <div class="count" id="count">8 bilans disponibles</div>
     </div>
     <div class="timeline" id="timeline"><article class="month-card open">
     <button class="month-toggle" type="button" aria-expanded="true">
+      <span class="month-main">
+        <span class="month-index month-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt=""></span>
+        <span class="month-copy"><span class="month-name">Novembre 2026</span><span class="month-meta">Classement HDV • 8 catégories • période de 30 jours</span></span>
+      </span>
+      <span class="chevron">⌄</span>
+    </button>
+    <div class="month-content"><div class="month-inner"><div class="month-actions">
+      <a class="action recap" href="https://tenmalexis.github.io/ventes-items-novembre26/" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon recap-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt="Logo récap HDV"></span><span class="action-copy"><span class="action-title">Voir le récap complet</span><span class="action-sub">Classements, volumes et données du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+      <a class="action video" href="https://www.youtube.com/watch?v=ekCIwtwaUrw" target="_blank" rel="noopener">
+        <span class="action-left"><span class="action-icon youtube-logo" aria-hidden="true"><span class="yt-play"></span></span><span class="action-copy"><span class="action-title">Voir la vidéo YouTube</span><span class="action-sub">Mon analyse complète du classement du mois</span></span></span><span class="action-arrow">→</span>
+      </a>
+    </div></div></div></article><article class="month-card">
+    <button class="month-toggle" type="button" aria-expanded="false">
       <span class="month-main">
         <span class="month-index month-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt=""></span>
         <span class="month-copy"><span class="month-name">Octobre 2026</span><span class="month-meta">Classement HDV • 8 catégories • période de 30 jours</span></span>
@@ -298,7 +312,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:27
     <button class="month-toggle" type="button" aria-expanded="false">
       <span class="month-main">
         <span class="month-index month-logo"><img src="https://api.dofusdb.fr/img/items/148036.png" alt=""></span>
-        <span class="month-copy"><span class="month-name">Septembre 2026</span><span class="month-meta">Classement HDV • ${r.categories || 7} catégories • période de 30 jours</span></span>
+        <span class="month-copy"><span class="month-name">Septembre 2026</span><span class="month-meta">Classement HDV • 7 catégories • période de 30 jours</span></span>
       </span>
       <span class="chevron">⌄</span>
     </button>
@@ -392,6 +406,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:27
 
 <script>
 const REPORTS = [
+  { month:'Novembre', year:2026, categories:8, recap:'https://tenmalexis.github.io/ventes-items-novembre26/', video:'https://www.youtube.com/watch?v=ekCIwtwaUrw' },
   { month:'Octobre', year:2026, categories:8, recap:'https://tenmalexis.github.io/ventes-items-octobre26/', video:'https://www.youtube.com/watch?v=R75KOyyugjU' },
   { month:'Septembre', year:2026, recap:'https://tenmalexis.github.io/ventes-items-septembre26/', video:'https://www.youtube.com/watch?v=0sGFllL6xcM' },
   { month:'Août', year:2026, recap:'https://tenmalexis.github.io/ventes-items-aout/', video:'https://www.youtube.com/watch?v=9gbuZ7aQ6hg' },
@@ -437,6 +452,7 @@ REPORTS.forEach((r, i) => {
   timeline.appendChild(article);
 });
 </script>
+
 
 
 
